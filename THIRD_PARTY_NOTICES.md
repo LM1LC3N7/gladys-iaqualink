@@ -49,3 +49,5 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 The structure of the app, `src/publisher.js`, `src/handlers.js` and the
 request budget come from integrations of the same author, under the Apache
 License 2.0 of this repository.
+
+iAquaLink and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Zodiac, Jandy or Fluidra.

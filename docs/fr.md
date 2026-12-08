@@ -122,3 +122,5 @@ de passe n'est jamais écrit sur disque ni dans les journaux.
 Licence Apache 2.0. La logique iAquaLink est portée de
 [flz/iaqualink-py](https://github.com/flz/iaqualink-py) (BSD-3-Clause, voir
 `THIRD_PARTY_NOTICES.md`).
+
+iAquaLink et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Zodiac, Jandy ni Fluidra, et non approuvée par eux.

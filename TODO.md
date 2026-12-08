@@ -61,6 +61,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header and footer logo of https://www.iaqualink.com/ (https://cdn.fluidrausa.com/-/media/website-assets/iaqualink2/logo/iaqualink_logo.png, 1000x237, white, copied as is to assets/logo.png and put on a dark card); no terms or press kit read, nothing against logos found; the site only says 'The trademarks and trade names used herein are the property of their respective owners' (© 2025 Fluidra), so no holder named: notice worded with 'their respective owner'.
+
 - Forum: no dedicated topic, no post from this module's work; one recap per
   wave in /t/10385, posted by the main session.
 - Reuse: flz/iaqualink-py (BSD-3-Clause) is Python, so its logic is ported,

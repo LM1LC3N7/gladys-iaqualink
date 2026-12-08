@@ -112,3 +112,5 @@ after a restart. No token or password is ever written to disk or to the logs.
 Apache License 2.0. The iAquaLink logic is ported from
 [flz/iaqualink-py](https://github.com/flz/iaqualink-py) (BSD-3-Clause, see
 `THIRD_PARTY_NOTICES.md`).
+
+iAquaLink and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Zodiac, Jandy or Fluidra.
